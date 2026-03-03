@@ -1,6 +1,6 @@
-package org.dam2.examencarrera.modelo.dto;
+﻿package org.dam2.reportcarrera.modelo.dto;
 
-import org.dam2.examencarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -29,3 +29,4 @@ public class CarreraConCorredorCompletoDto {
 	private int dorsal;
 
 }
+

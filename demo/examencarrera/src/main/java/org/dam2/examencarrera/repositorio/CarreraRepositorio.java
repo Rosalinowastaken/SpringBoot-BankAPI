@@ -1,10 +1,10 @@
-package org.dam2.examencarrera.repositorio;
+﻿package org.dam2.reportcarrera.repositorio;
 
 import java.util.List;
 
-import org.dam2.examencarrera.modelo.entidad.Carrera;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
-import org.dam2.examencarrera.modelo.entidad.PuntoControl;
+import org.dam2.reportcarrera.modelo.entidad.Carrera;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.entidad.PuntoControl;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
@@ -39,3 +39,4 @@ public interface CarreraRepositorio extends CrudRepository<Carrera, String> {
 	List <PuntoControl> findAllPtos ();
 
 }
+

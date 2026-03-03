@@ -1,11 +1,11 @@
-package org.dam2.examencarrera.controlador;
+﻿package org.dam2.reportcarrera.controlador;
 
 import java.util.List;
 import java.util.Optional;
 
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
-import org.dam2.examencarrera.servicio.ICorredorServicio;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.servicio.ICorredorServicio;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -52,3 +52,4 @@ public class CorredorControlador {
 
 
 }
+

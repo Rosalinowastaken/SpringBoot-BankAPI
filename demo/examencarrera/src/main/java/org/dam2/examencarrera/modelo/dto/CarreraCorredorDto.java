@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.modelo.dto;
+﻿package org.dam2.reportcarrera.modelo.dto;
 
 import jakarta.persistence.FetchType;
 import jakarta.persistence.ManyToOne;
@@ -34,3 +34,4 @@ public class CarreraCorredorDto {
 	private int dorsal;
 
 }
+

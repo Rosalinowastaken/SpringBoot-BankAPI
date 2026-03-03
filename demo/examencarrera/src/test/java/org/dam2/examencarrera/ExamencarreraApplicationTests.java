@@ -1,13 +1,14 @@
-package org.dam2.examencarrera;
+﻿package org.dam2.reportcarrera;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ExamencarreraApplicationTests {
+class reportcarreraApplicationTests {
 
 	@Test
 	void contextLoads() {
 	}
 
 }
+

@@ -1,9 +1,9 @@
-package org.dam2.examencarrera.modelo.dto;
+﻿package org.dam2.reportcarrera.modelo.dto;
 
 import java.time.LocalDate;
 import java.util.List;
 
-import org.dam2.examencarrera.modelo.entidad.PuntoControl;
+import org.dam2.reportcarrera.modelo.entidad.PuntoControl;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -31,3 +31,4 @@ public class CarreraConPCDto {
 	private List<PuntoControlDto> pcs;
 
 }
+

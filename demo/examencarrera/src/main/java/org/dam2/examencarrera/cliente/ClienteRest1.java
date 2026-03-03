@@ -1,17 +1,17 @@
-package org.dam2.examencarrera.cliente;
+﻿package org.dam2.reportcarrera.cliente;
 
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
 
-import org.dam2.examencarrera.modelo.dto.CarreraConCorredorCompletoDto;
-import org.dam2.examencarrera.modelo.dto.CarreraCorredorDto;
-import org.dam2.examencarrera.modelo.dto.CarreraDto;
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Carrera;
-import org.dam2.examencarrera.modelo.entidad.CarreraCorredor;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.dto.CarreraConCorredorCompletoDto;
+import org.dam2.reportcarrera.modelo.dto.CarreraCorredorDto;
+import org.dam2.reportcarrera.modelo.dto.CarreraDto;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Carrera;
+import org.dam2.reportcarrera.modelo.entidad.CarreraCorredor;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.client.RestClientException;
 import org.springframework.web.client.RestTemplate;
@@ -141,3 +141,4 @@ public class ClienteRest1 {
 	}
 
 }
+

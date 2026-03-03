@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.modelo.entidad;
+﻿package org.dam2.reportcarrera.modelo.entidad;
 
 import jakarta.persistence.PrePersist;
 
@@ -11,3 +11,4 @@ public class CorredorListener {
 	}
 
 }
+

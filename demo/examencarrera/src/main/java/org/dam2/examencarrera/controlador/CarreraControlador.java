@@ -1,20 +1,20 @@
-package org.dam2.examencarrera.controlador;
+﻿package org.dam2.reportcarrera.controlador;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-import org.dam2.examencarrera.errores.RollBackException;
-import org.dam2.examencarrera.modelo.dto.CarreraConCorredorCompletoDto;
-import org.dam2.examencarrera.modelo.dto.CarreraCorredorDto;
-import org.dam2.examencarrera.modelo.dto.CarreraDto;
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Carrera;
-import org.dam2.examencarrera.modelo.entidad.CarreraCorredor;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
-import org.dam2.examencarrera.servicio.ICarreraCorredorServicio;
-import org.dam2.examencarrera.servicio.ICarreraServicio;
-import org.dam2.examencarrera.servicio.ICorredorServicio;
+import org.dam2.reportcarrera.errores.RollBackException;
+import org.dam2.reportcarrera.modelo.dto.CarreraConCorredorCompletoDto;
+import org.dam2.reportcarrera.modelo.dto.CarreraCorredorDto;
+import org.dam2.reportcarrera.modelo.dto.CarreraDto;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Carrera;
+import org.dam2.reportcarrera.modelo.entidad.CarreraCorredor;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.servicio.ICarreraCorredorServicio;
+import org.dam2.reportcarrera.servicio.ICarreraServicio;
+import org.dam2.reportcarrera.servicio.ICorredorServicio;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -129,3 +129,4 @@ public class CarreraControlador {
 		return ResponseEntity.ok(carreraServicio.clasificacionCarreraMasAntigua());
 	}
 }
+

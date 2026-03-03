@@ -1,10 +1,10 @@
-package org.dam2.examencarrera.servicio;
+﻿package org.dam2.reportcarrera.servicio;
 
 import java.util.List;
 import java.util.Optional;
 
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
 
 public interface ICorredorServicio {
 	
@@ -13,3 +13,4 @@ public interface ICorredorServicio {
 	public Optional<CorredorDto> findByDNI(String dni);
 
 }
+

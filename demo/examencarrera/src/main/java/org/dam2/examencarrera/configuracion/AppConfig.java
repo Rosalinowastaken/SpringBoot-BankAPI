@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.configuracion;
+﻿package org.dam2.reportcarrera.configuracion;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.context.annotation.Bean;
@@ -14,3 +14,4 @@ public class AppConfig {
 	}
 
 }
+

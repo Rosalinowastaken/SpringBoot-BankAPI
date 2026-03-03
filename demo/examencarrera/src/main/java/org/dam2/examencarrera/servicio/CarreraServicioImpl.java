@@ -1,18 +1,18 @@
-package org.dam2.examencarrera.servicio;
+﻿package org.dam2.reportcarrera.servicio;
 
 import java.util.List;
 import java.util.Optional;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-import org.dam2.examencarrera.configuracion.DtoConverter;
-import org.dam2.examencarrera.modelo.dto.CarreraConPCDto;
-import org.dam2.examencarrera.modelo.dto.CarreraDto;
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Carrera;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
-import org.dam2.examencarrera.repositorio.CarreraCorredorRepositorio;
-import org.dam2.examencarrera.repositorio.CarreraRepositorio;
+import org.dam2.reportcarrera.configuracion.DtoConverter;
+import org.dam2.reportcarrera.modelo.dto.CarreraConPCDto;
+import org.dam2.reportcarrera.modelo.dto.CarreraDto;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Carrera;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.repositorio.CarreraCorredorRepositorio;
+import org.dam2.reportcarrera.repositorio.CarreraRepositorio;
 import org.modelmapper.ModelMapper;
 import org.modelmapper.TypeMap;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -93,3 +93,4 @@ public class CarreraServicioImpl implements ICarreraServicio {
 	}
 
 }
+

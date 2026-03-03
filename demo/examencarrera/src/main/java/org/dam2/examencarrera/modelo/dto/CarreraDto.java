@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.modelo.dto;
+﻿package org.dam2.reportcarrera.modelo.dto;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -27,3 +27,4 @@ public class CarreraDto {
 	private int maximo;
 	private LocalDate fecha;
 }
+

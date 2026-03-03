@@ -1,11 +1,11 @@
-package org.dam2.examencarrera.repositorio;
+﻿package org.dam2.reportcarrera.repositorio;
 
 import java.util.List;
 import java.util.Optional;
 
-import org.dam2.examencarrera.modelo.entidad.Carrera;
-import org.dam2.examencarrera.modelo.entidad.CarreraCorredor;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.entidad.Carrera;
+import org.dam2.reportcarrera.modelo.entidad.CarreraCorredor;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
@@ -24,3 +24,4 @@ public interface CarreraCorredorRepositorio extends CrudRepository<CarreraCorred
 	Optional<CarreraCorredor> findByCarreraAndCorredor(Carrera carrera,Corredor corredor);
 	
 }
+

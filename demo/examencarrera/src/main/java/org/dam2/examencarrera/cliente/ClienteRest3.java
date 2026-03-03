@@ -1,9 +1,9 @@
-package org.dam2.examencarrera.cliente;
+﻿package org.dam2.reportcarrera.cliente;
 
 import java.util.Arrays;
 
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.client.RestClientException;
 import org.springframework.web.client.RestTemplate;
@@ -37,3 +37,4 @@ public class ClienteRest3 {
 	}
 
 }
+

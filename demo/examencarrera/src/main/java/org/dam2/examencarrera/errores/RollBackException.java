@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.errores;
+﻿package org.dam2.reportcarrera.errores;
 
 public class RollBackException extends RuntimeException {
 	private String mensaje;
@@ -23,3 +23,4 @@ public class RollBackException extends RuntimeException {
 	
 
 }
+

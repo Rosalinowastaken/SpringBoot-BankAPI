@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.modelo.entidad;
+﻿package org.dam2.reportcarrera.modelo.entidad;
 
 import java.io.Serializable;
 import java.time.LocalDate;
@@ -47,3 +47,4 @@ public class CarreraCorredor implements Serializable {
 	private int dorsal;
 
 }
+

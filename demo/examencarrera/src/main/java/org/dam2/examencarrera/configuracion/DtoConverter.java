@@ -1,4 +1,4 @@
-package org.dam2.examencarrera.configuracion;
+﻿package org.dam2.reportcarrera.configuracion;
 
 import java.util.Collection;
 import java.util.List;
@@ -46,3 +46,4 @@ public class DtoConverter {
 	 }
 
 }
+

@@ -1,14 +1,14 @@
-package org.dam2.examencarrera.servicio;
+﻿package org.dam2.reportcarrera.servicio;
 
 import java.util.List;
 import java.util.Optional;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-import org.dam2.examencarrera.configuracion.DtoConverter;
-import org.dam2.examencarrera.modelo.dto.CorredorDto;
-import org.dam2.examencarrera.modelo.entidad.Corredor;
-import org.dam2.examencarrera.repositorio.CorredorRepositorio;
+import org.dam2.reportcarrera.configuracion.DtoConverter;
+import org.dam2.reportcarrera.modelo.dto.CorredorDto;
+import org.dam2.reportcarrera.modelo.entidad.Corredor;
+import org.dam2.reportcarrera.repositorio.CorredorRepositorio;
 import org.modelmapper.ModelMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -50,3 +50,4 @@ public class CorredorServicioImpl implements ICorredorServicio {
 	
 	
 }
+
